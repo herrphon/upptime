@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "auth-bridge",
     "status": "down",
-    "uptime": "50.16%",
+    "uptime": "50.14%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 92,
     "dailyMinutesDown": {
-      "2026-12-29": 412,
+      "2026-12-30": 356,
+      "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
@@ -379,8 +380,7 @@
       "2026-01-03": 1440,
       "2026-01-02": 1440,
       "2026-01-01": 1440,
-      "2025-12-31": 1440,
-      "2025-12-30": 1440
+      "2025-12-31": 1440
     }
   },
   {
@@ -389,7 +389,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "auth-bridge-test-1",
     "status": "down",
-    "uptime": "50.73%",
+    "uptime": "50.71%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -400,7 +400,8 @@
     "timeMonth": 0,
     "timeYear": 413,
     "dailyMinutesDown": {
-      "2026-12-29": 413,
+      "2026-12-30": 356,
+      "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
@@ -763,8 +764,7 @@
       "2026-01-03": 1440,
       "2026-01-02": 1440,
       "2026-01-01": 1440,
-      "2025-12-31": 1440,
-      "2025-12-30": 1440
+      "2025-12-31": 1440
     }
   },
   {
@@ -779,8 +779,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "94.68%",
     "time": 446,
-    "timeDay": 473,
-    "timeWeek": 483,
+    "timeDay": 464,
+    "timeWeek": 482,
     "timeMonth": 432,
     "timeYear": 445,
     "dailyMinutesDown": {
@@ -814,16 +814,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "software-center-test-1",
     "status": "up",
-    "uptime": "81.52%",
+    "uptime": "81.53%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "32.60%",
     "time": 440,
-    "timeDay": 508,
-    "timeWeek": 482,
-    "timeMonth": 434,
-    "timeYear": 435,
+    "timeDay": 464,
+    "timeWeek": 478,
+    "timeMonth": 433,
+    "timeYear": 436,
     "dailyMinutesDown": {
       "2026-01-28": 30,
       "2026-01-29": 49,
@@ -1088,10 +1088,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "94.13%",
     "time": 887,
-    "timeDay": 1134,
-    "timeWeek": 1186,
+    "timeDay": 1036,
+    "timeWeek": 1202,
     "timeMonth": 877,
-    "timeYear": 880,
+    "timeYear": 881,
     "dailyMinutesDown": {
       "2026-01-16": 101,
       "2026-03-06": 503,
@@ -1142,11 +1142,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "60.53%",
-    "time": 1054,
-    "timeDay": 1467,
-    "timeWeek": 1818,
-    "timeMonth": 1293,
-    "timeYear": 1085,
+    "time": 1055,
+    "timeDay": 1185,
+    "timeWeek": 1813,
+    "timeMonth": 1291,
+    "timeYear": 1086,
     "dailyMinutesDown": {
       "2026-01-12": 144,
       "2026-01-11": 1440,
@@ -1320,7 +1320,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-29": 413,
+      "2026-12-30": 356,
+      "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
@@ -1683,8 +1684,7 @@
       "2026-01-03": 1440,
       "2026-01-02": 1440,
       "2026-01-01": 1440,
-      "2025-12-31": 1440,
-      "2025-12-30": 1440
+      "2025-12-31": 1440
     }
   },
   {
@@ -1699,9 +1699,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 115,
-    "timeDay": 78,
-    "timeWeek": 101,
-    "timeMonth": 91,
+    "timeDay": 79,
+    "timeWeek": 99,
+    "timeMonth": 89,
     "timeYear": 101,
     "dailyMinutesDown": {
       "2026-01-04": 24
